@@ -1,1 +1,1 @@
-https://yadavsharadio.github.io/yadavsharadresume/
+https://yadavsharadio.github.io/yadavsharadresume.github.io/
